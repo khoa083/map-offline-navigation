@@ -144,4 +144,4 @@ The project is built with **Clean Architecture** and follows the **MVVM (Model-V
 Pull requests and issue reports are welcome. Help us improve Kblack: Offline Map Navigation!
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
